@@ -100,7 +100,7 @@ Certificate
 - PCCE C++ Lv4 1000점
 - PCCP C++ Lv4 784점
 - TOPCIT 수준3 510점
-
+- JLPT N2 
 
 장학생
 -----
@@ -119,22 +119,20 @@ todo
 
 Study Plan
 -------------
-- Docker
-- Cloud
-- AI/ML
+- C# (winform & WPF)
 - Military SW
-- Linear Algebra
 - Discrete Mathematics
-
-Books I read
-------------
-혼자 공부하는 컴퓨터 구조 + 운영체제 (한빛미디어)
 
 취미
 ---
 - 미드, 영드
 - 요리
 - 독서
+
+WORK
+---
+- T/FA-50 관련 업무 (국내 및 수출)
+
 
 Contacts
 ----
