@@ -122,7 +122,9 @@ Study Plan
 - C# (winform & WPF)
 - Military SW
 - Discrete Mathematics
-
+- 정보처리기사
+- 한능검 3급
+  
 취미
 ---
 - 미드, 영드
