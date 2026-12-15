@@ -95,7 +95,7 @@ Work Experience
 
 Certificate
 ---------
-- TOEIC 950 (expired)
+- TOEIC 950
 - OPIc AL (2024.9.11 취득)
 - PCCE C++ Lv4 1000점
 - PCCP C++ Lv4 784점
