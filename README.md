@@ -111,12 +111,6 @@ Language
 - English - Fluent
 - Japanese - Is able to communicate.
 
-todo
-----
-- 정보처리기사
-- 일본어
-- C++
-
 Study Plan
 -------------
 - C# (winform & WPF)
